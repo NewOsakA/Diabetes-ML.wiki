@@ -46,14 +46,7 @@ These files are in [src/diabetes_ml on the experiment branch](https://github.com
 
 ## Which numbers belong to which stage?
 
-```mermaid
-flowchart LR
-    A[inner_results.csv] --> B[Choose settings]
-    B --> C[outer_results.csv]
-    C --> D[Evaluate the selection procedure]
-    B --> E[Final development search]
-    E --> F[Save model artifacts]
-```
+![Diagram: Code and Files](https://raw.githubusercontent.com/wiki/NewOsakA/diabetes-ml/assets/evidence-map.png)
 
 `inner_results.csv` contains model-selection estimates. `outer_results.csv` contains the separate evaluation results for the nested study. `oof_summary.csv` pools outer evaluation predictions. A final saved model's selection score is not a new test score.
 

@@ -12,12 +12,7 @@ We increase the penalty for errors involving less common classes. This changes h
 
 We tested **inverse-frequency weighting** and **square-root inverse-frequency weighting**. The square root makes the correction less extreme. The Experiment 1 selected MLP used square-root weights.
 
-```mermaid
-flowchart LR
-    A[Same training rows] --> B[Errors receive different weights]
-    B --> C[Rare-class errors contribute more to loss]
-    C --> D[Evaluate the tradeoff on separate rows]
-```
+![Diagram: Training Techniques](https://raw.githubusercontent.com/wiki/NewOsakA/diabetes-ml/assets/class-weighting.png)
 
 Greater weighting can increase minority recall while reducing precision or accuracy. It is not a free improvement.
 

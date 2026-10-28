@@ -21,17 +21,7 @@ The model choice and decision settings were saved before calculating test perfor
 
 Experiment 2 uses only the **228,312 development rows** from Experiment 1's training and validation portions. The 25,368 historical test rows do not enter its fitting, tuning or evaluation.
 
-```mermaid
-flowchart TD
-    A[Development rows only] --> B[Make three outer folds]
-    B --> C[Hold one outer fold aside]
-    C --> D[Use the other two folds for inner model selection]
-    D --> E[Two inner folds compare candidate settings]
-    E --> F[Freeze the selected configuration and policy]
-    F --> G[Refit within outer training rows]
-    G --> H[Evaluate once on the held-aside outer fold]
-    H --> I[Repeat until each outer fold has been evaluated]
-```
+![Diagram: How We Evaluate](https://raw.githubusercontent.com/wiki/NewOsakA/diabetes-ml/assets/nested-evaluation.png)
 
 **Inner folds choose settings. Outer folds evaluate the selection procedure.** This is why the design is called “nested.” Each outer evaluation can select a different model configuration. [Nested cross-validation documentation](https://scikit-learn.org/stable/auto_examples/model_selection/plot_nested_cross_validation_iris.html)
 

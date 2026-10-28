@@ -29,7 +29,7 @@ The following are **means across the three outer folds**. They compare models wi
 
 ![Experiment 2 mean macro F1: 0.4621 fixed weighted MLP, 0.4633 tuned MLP, 0.4651 tuned CatBoost and 0.4648 overall selection.](https://raw.githubusercontent.com/wiki/NewOsakA/diabetes-ml/assets/experiment-2-comparison.png)
 
-The overall procedure improved macro F1 by about **0.0026 before rounding**, or roughly **0.0027 using the displayed rounded values**. This is a modest gain, not a large breakthrough.
+Using the displayed values, the overall procedure improved macro F1 by **about 0.0027**. This is a modest gain, not a large breakthrough.
 
 The tuned MLP found more prediabetes responses on average, but its 4.2% precision means most prediabetes predictions were still wrong. We cannot judge it by recall alone.
 

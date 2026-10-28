@@ -2,14 +2,7 @@
 
 Imagine learning from practice questions that already include the answers. You make a guess, compare it with the answer, and adjust how you approach the next question. **Supervised learning** follows that pattern using numerical calculations.
 
-```mermaid
-flowchart TD
-    A[21 health indicators] --> B[Model produces three class scores]
-    B --> C[Compare with the known survey label]
-    C --> D[Loss measures the prediction error]
-    D --> E[Optimizer adjusts model parameters]
-    E --> B
-```
+![Diagram: How Models Learn](https://raw.githubusercontent.com/wiki/NewOsakA/diabetes-ml/assets/learning-loop.png)
 
 This loop happens on **training rows**. Later, we evaluate the model on separate rows. The goal is to learn useful patterns, rather than just fit the practice answers.
 

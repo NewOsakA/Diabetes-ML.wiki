@@ -29,13 +29,7 @@ You do not need to know Python or machine learning to read this wiki. Start with
 
 ## Two experiments, two different questions
 
-```mermaid
-flowchart TD
-    A[Health indicator dataset] --> B[Experiment 1: fixed train, validation and test split]
-    A --> C[Experiment 2: development-only nested cross-validation]
-    B --> D[Question: how do our baseline and improved models compare on held-out rows?]
-    C --> E[Question: how stable is a broader model-selection procedure across folds?]
-```
+![Diagram: Home](https://raw.githubusercontent.com/wiki/NewOsakA/diabetes-ml/assets/two-experiments.png)
 
 **Do not directly rank an Experiment 1 test score against an Experiment 2 cross-validation score.** Their evaluation data and procedures differ.
 
